@@ -2,7 +2,7 @@
 
 Opt-in, O(1)-filterable structured **AMD SVM** and **Intel VMX** VM-exit instrumentation modules for upstream [Bochs](https://github.com/bochs-emu/Bochs).
 
-Works out-of-the-box on unmodified upstream `bochs-emu/Bochs` (`master` >= `e67a54f50`, which includes `BX_INSTR_SVM_VMEXIT` from [PR #1043](https://github.com/bochs-emu/Bochs/pull/1043) alongside `BX_INSTR_VMEXIT`). All hot-loop instruction and memory instrumentation macros are compiled out as empty, so normal guest execution incurs **zero per-instruction overhead**.
+Works out-of-the-box on unmodified upstream `bochs-emu/Bochs` (`master` >= `157c161d8`, which includes `BX_INSTR_SVM_VMEXIT` from [PR #1043](https://github.com/bochs-emu/Bochs/pull/1043) alongside `BX_INSTR_VMEXIT`). All hot-loop instruction and memory instrumentation macros are compiled out as empty, so normal guest execution incurs **zero per-instruction overhead**.
 
 ## Included Self-Contained Modules
 
